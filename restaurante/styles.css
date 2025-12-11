@@ -1,0 +1,197 @@
+/* ----------------------------------------------------
+   GENERAL
+---------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Georgia", serif;
+    background: #111;
+    color: #fff;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-weight: normal;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ----------------------------------------------------
+   NAVBAR
+---------------------------------------------------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    background: transparent;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d9b07c;
+    font-family: "Times New Roman";
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    font-size: 16px;
+    padding-bottom: 4px;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #d9b07c;
+}
+
+nav ul li a.active {
+    border-bottom: 2px solid #d9b07c;
+}
+
+/* ----------------------------------------------------
+   HOME – HERO SECTION
+---------------------------------------------------- */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.btn {
+    padding: 12px 26px;
+    font-size: 18px;
+    background: transparent;
+    border: 2px solid #d9b07c;
+    color: #d9b07c;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #d9b07c;
+    color: #111;
+}
+
+/* Imagen principal */
+.hero-image img {
+    max-width: 480px;
+    border-radius: 10px;
+}
+
+/* ----------------------------------------------------
+   IMPORTANT: PAGE SECTIONS (ABOUT, MENU, EVENTS, ETC)
+---------------------------------------------------- */
+.page-section {
+    padding: 80px 60px;
+    max-width: 900px;
+}
+
+.page-section h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+    color: #d9b07c;
+}
+
+.page-section p {
+    font-size: 18px;
+    color: #ddd;
+}
+
+/* ----------------------------------------------------
+   MENU PAGE LIST
+---------------------------------------------------- */
+.menu-list {
+    margin-top: 40px;
+}
+
+.menu-item {
+    margin-bottom: 35px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #333;
+}
+
+.menu-item h3 {
+    font-size: 26px;
+    color: #d9b07c;
+}
+
+.menu-item p {
+    color: #ccc;
+}
+
+/* ----------------------------------------------------
+   RESERVATIONS FORM
+---------------------------------------------------- */
+.reservation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 400px;
+}
+
+.reservation-form label {
+    font-size: 18px;
+    color: #d9b07c;
+}
+
+.reservation-form input {
+    padding: 10px;
+    font-size: 16px;
+    background: #222;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.reservation-form input:focus {
+    border-color: #d9b07c;
+    outline: none;
+}
+
+/* ----------------------------------------------------
+   CONTACT PAGE
+---------------------------------------------------- */
+.page-section p {
+    margin-bottom: 12px;
+}
+
+/* ----------------------------------------------------
+   RESPONSIVE DESIGN
+---------------------------------------------------- */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image img {
+        margin-top: 40px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

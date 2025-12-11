@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steakhouse - Reservations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Steakhouse</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="active" href="reservations.html">Reservations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- RESERVATION SECTION -->
+    <section class="page-section">
+        <h1>Reservations</h1>
+        <p>Book your table and enjoy an unforgettable dining experience.</p>
+
+        <div class="reservation-container">
+
+            <form action="#" class="reservation-form">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+                <label for="date">Reservation Date</label>
+                <input type="date" id="date" required>
+
+                <label for="time">Reservation Time</label>
+                <input type="time" id="time" required>
+
+                <label for="people">Number of People</label>
+                <select id="people" required>
+                    <option value="">Select number of guests</option>
+                    <option>1 Person</option>
+                    <option>2 People</option>
+                    <option>3 People</option>
+                    <option>4 People</option>
+                    <option>5 People</option>
+                    <option>6+ People</option>
+                </select>
+
+                <label for="notes">Additional Notes</label>
+                <textarea id="notes" rows="4" placeholder="Special requests (optional)"></textarea>
+
+                <button type="submit" class="btn">Confirm Reservation</button>
+
+            </form>
+
+        </div>
+    </section>
+
+</body>
+</html>
